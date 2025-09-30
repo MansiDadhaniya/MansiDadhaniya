@@ -1,0 +1,1 @@
+<img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExYzgwZnZtcm9ucHlrZGVudDY2MmRjNnBiNjAxc3FpOWp0MHNpNXgxNSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/Cmr1OMJ2FN0B2/giphy.gif" width="40%" alt="gif" align="center">
